@@ -112,6 +112,31 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const PROJECTS_LIST: ProjectItem[] = [
   {
+    id: 'scholarflow-ai',
+    title: 'ScholarFlow AI',
+    category: 'Full-Stack AI Platform',
+    shortDescription:
+      'College feedback and support platform with role-based portals, AI analysis, analytics, notifications, and report exports.',
+    detailedSummary:
+      'ScholarFlow AI is a full-stack student feedback platform that helps colleges collect concerns, protect anonymous submissions, and turn campus feedback into actionable improvements. It combines student and administrator portals with Gemini-powered sentiment analysis, structured issue summaries, real-time status tracking, analytics, and CSV/PDF reporting.',
+    highlights: [
+      'Role-based student and administrator experiences with secure local or Firebase authentication',
+      'Gemini sentiment, urgency, category, PII-redaction, clustering, and recommendation workflows',
+      'PostgreSQL analytics dashboards with filtering, KPI trends, issue heatmaps, and CSV/PDF exports',
+    ],
+    techStack: [
+      'React',
+      'TypeScript',
+      'Node.js',
+      'PostgreSQL',
+      'Gemini AI',
+      'Firebase',
+    ],
+    githubUrl: 'https://github.com/abhilashsharma515-create/Student-support-Feedback',
+    imageUrl: '/src/assets/images/project_scholarflow_ai.svg',
+    imageAlt: 'ScholarFlow AI dashboard with student feedback cards, analytics charts, and an indigo campus support theme',
+  },
+  {
     id: 'cybo-cybershield',
     title: 'Cybo (CyberShield)',
     category: 'Cybersecurity Interface',
